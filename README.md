@@ -1,12 +1,60 @@
-# Prototype Grid
+<div align="center">
 
-World-space greybox grid for URP. Lines stay in meters whatever the object's scale.
+# 🟧 Prototype Grid
 
-Install: Package Manager > + > Install package from git URL > `https://github.com/theRRenDev/prototype-grid.git`
+**A world-space greybox grid for Unity URP.**<br>
+Scale anything. The grid never stretches.
 
-Or from a local copy: Install package from disk > pick `package.json`.
+[![Unity 6](https://img.shields.io/badge/Unity-6-black?logo=unity&logoColor=white)](https://unity.com)
+[![URP 17+](https://img.shields.io/badge/URP-17%2B-2b7de9)](https://docs.unity3d.com/Manual/urp/urp-introduction.html)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f28c38)](LICENSE.md)
 
-Use: drag a material from `Packages/Prototype Grid/Runtime` onto an object.
-For a new color, copy a material into your `Assets` folder and edit the copy.
+<img src="Documentation~/hero.png" alt="Greybox room with gray walls, orange stairs, crates and an arch, all covered by one aligned meter grid" width="100%">
 
-Limits: URP Forward / Forward+ only. Lit by the main light and ambient; no point or spot lights, no fog.
+</div>
+
+## ✨ Features
+
+- 📏 **Real meters.** Big cells are 1 m by default, so you can read sizes at a glance.
+- 🧊 **No UVs needed.** The grid is projected in world space and lines up across objects.
+- 🏁 **Checker and sub-lines.** Both are easy to tune, and lines are anti-aliased.
+- 🌗 **Lit.** Takes main light, soft shadows and ambient.
+- 🪶 **No textures.** One shader, two ready materials.
+
+## 📦 Install
+
+In Unity, open **Window > Package Manager**, then **+ > Install package from git URL** and paste:
+
+```text
+https://github.com/theRRenDev/prototype-grid.git
+```
+
+## 🚀 Use
+
+1. In the Project window, open `Packages/Prototype Grid/Runtime`.
+2. Drag `mat_prototype-grid` or `mat_prototype-grid-orange` onto an object.
+3. Want another color? Copy a material into your `Assets` folder and edit the copy.
+
+<img src="Documentation~/colors.png" alt="Six cubes with the grid in gray, orange, blue, green, red and purple" width="100%">
+
+## 🎛️ Settings
+
+| Property | Default | What it does |
+|---|---|---|
+| **Base Color** | gray | Surface color |
+| **Large Cell Size (m)** | `1` | Size of one big cell |
+| **Subdivisions Per Cell** | `4` | Small cells inside a big one |
+| **Line Width (m)** | `0.02` | Thickness of the big lines |
+| **Line Color** | dark gray | Color of all lines |
+| **Checker Contrast** | `0.12` | How dark every other cell is. `0` turns it off |
+
+## ⚠️ Good to know
+
+- Works with URP **Forward** and **Forward+**. Deferred, Built-in and HDRP are not supported.
+- Point lights, spot lights and fog have no effect.
+- The grid is fixed to the world, so it slides over objects that move.
+- Tested on Unity 6.6 and 6.7.
+
+## 📄 License
+
+[MIT](LICENSE.md). Made by **Eren** ([@theRRenDev](https://github.com/theRRenDev)).
