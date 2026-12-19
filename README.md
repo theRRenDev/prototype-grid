@@ -9,7 +9,7 @@ Scale anything. The grid never stretches.
 [![URP 17+](https://img.shields.io/badge/URP-17%2B-2b7de9)](https://docs.unity3d.com/Manual/urp/urp-introduction.html)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f28c38)](LICENSE.md)
 
-<img src="Documentation~/hero.png" alt="Greybox room with gray walls, orange stairs, crates and an arch, all covered by one aligned meter grid" width="100%">
+<img src="Documentation~/hero.png" alt="Greybox room with orange stairs leading up to a platform with an arch, and crates in front, all covered by one aligned meter grid" width="100%">
 
 </div>
 
