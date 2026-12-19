@@ -19,7 +19,7 @@ Scale anything. The grid never stretches.
 - 🧊 **No UVs needed.** The grid is projected in world space and lines up across objects.
 - 🏁 **Checker and sub-lines.** Both are easy to tune, and lines are anti-aliased.
 - 🌗 **Lit.** Takes main light, soft shadows and ambient.
-- 🪶 **No textures.** One shader, two ready materials.
+- 🪶 **No textures.** One shader, six ready materials.
 
 ## 📦 Install
 
@@ -32,7 +32,7 @@ https://github.com/theRRenDev/prototype-grid.git
 ## 🚀 Use
 
 1. In the Project window, open `Packages/Prototype Grid/Runtime`.
-2. Drag `mat_prototype-grid` or `mat_prototype-grid-orange` onto an object.
+2. Drag a material onto an object. Gray is `mat_prototype-grid`; `-orange`, `-blue`, `-green`, `-red` and `-purple` are next to it.
 3. Want another color? Copy a material into your `Assets` folder and edit the copy.
 
 <img src="Documentation~/colors.png" alt="Six cubes with the grid in gray, orange, blue, green, red and purple" width="100%">
