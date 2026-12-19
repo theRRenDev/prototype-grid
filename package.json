@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "displayName": "Prototype Grid",
   "description": "World-space greybox grid shader for URP, with gray and orange materials.",
+  "license": "MIT",
   "unity": "6000.0",
   "dependencies": {
     "com.unity.render-pipelines.universal": "17.0.0"
